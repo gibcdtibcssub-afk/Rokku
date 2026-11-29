@@ -56,8 +56,6 @@ function preload ()
   this.load.image('right', 'right.png');
   this.load.image('up', 'up.png');
   this.load.image('down', 'down.png');
-  this.load.image('fog1', 'fog1.png');
-  this.load.image('fog2', 'fog2.png');
   this.load.image('ctrls', 'control_btn.png');
   this.load.image('start', 'start_button.png');
   this.load.image('disc', 'discord_ico.png')
